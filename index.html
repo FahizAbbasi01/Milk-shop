@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Gousia Milk Shop</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700;800&family=Lilita+One&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1e0809);--ink:light-dark(#2a0608,#fff1ea);--soft:light-dark(#fff3c9,#3a1214);--line:light-dark(#e7cfcb,#5c2a2c);--red:light-dark(#c8141c,#ff8d86)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}.in{max-width:1160px;margin:auto}
+h1,h2,h3{font-family:'Lilita One',Figtree,sans-serif;font-weight:400;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px);margin:0 0 18px}p{margin:0;max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 26px;border:0;border-radius:8px;background:#ffd21f;color:#2a0608;font:700 17px/1.2 Figtree,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#ffdf5c}:focus-visible{outline:3px solid #ffd21f;outline-offset:3px;box-shadow:0 0 0 3px #2a0608}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<!--SYM--><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="gs"><stop offset="0" stop-color="#8d98a3"/><stop offset=".25" stop-color="#eef2f5"/><stop offset=".6" stop-color="#b9c3cc"/><stop offset="1" stop-color="#6d7883"/></linearGradient>
+<linearGradient id="gm"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#fdfaf2"/><stop offset="1" stop-color="#dcd6ca"/></linearGradient>
+<linearGradient id="gc"><stop offset="0" stop-color="#d98452"/><stop offset=".5" stop-color="#bd6236"/><stop offset="1" stop-color="#8a4022"/></linearGradient>
+<linearGradient id="gg"><stop offset="0" stop-color="#ffd768"/><stop offset=".55" stop-color="#f3b02c"/><stop offset="1" stop-color="#c98212"/></linearGradient>
+<symbol id="can" viewBox="0 0 160 230"><path d="M62 24c0-22 36-22 36 0" fill="none" stroke="#8d98a3" stroke-width="7"/><path d="M34 92C6 86 6 134 32 132M126 92c28-6 28 42 2 40" fill="none" stroke="#8d98a3" stroke-width="8"/><path d="M50 50h60v18c4 16 26 24 26 48v98q0 14-14 14H38q-14 0-14-14v-98c0-24 22-32 26-48z" fill="url(#gs)"/><rect x="40" y="24" width="80" height="28" rx="8" fill="url(#gs)"/><path d="M40 44h80" stroke="#6d7883" stroke-width="3"/><path d="M24 128h112v58H24z" fill="#ffd21f"/><path d="M24 128h112M24 186h112" stroke="#8f0d14" stroke-width="4"/><path d="M80 136c12 17 16 22 16 30a16 16 0 0 1-32 0c0-8 4-13 16-30z" fill="#8f0d14"/><path d="M40 100v112" stroke="#fff" stroke-width="7" opacity=".55" stroke-linecap="round"/></symbol>
+<symbol id="milk" viewBox="0 0 110 230"><path d="M37 34h36v32c2 24 25 34 25 64v82q0 14-14 14H26q-14 0-14-14v-82c0-30 23-40 25-64z" fill="#dcebf0"/><path d="M41 74h28c5 20 23 32 23 58v78q0 10-10 10H28q-10 0-10-10v-78c0-26 18-38 23-58z" fill="url(#gm)"/><rect x="32" y="12" width="46" height="26" rx="6" fill="#ffd21f"/><path d="M32 30h46" stroke="#c98212" stroke-width="3"/><path d="M28 130v72" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="M92 128v84" stroke="#b9c9cf" stroke-width="4" stroke-linecap="round"/></symbol>
+<symbol id="dahi" viewBox="0 0 220 140"><path d="M12 44h196c-4 50-36 88-56 92H68C48 132 16 94 12 44z" fill="url(#gc)"/><ellipse cx="110" cy="42" rx="102" ry="30" fill="#d98452"/><ellipse cx="110" cy="43" rx="88" ry="22" fill="#fffdf6"/><path d="M58 42c20-22 44 8 62-8s36-2 40 10" fill="none" stroke="#e2d9c5" stroke-width="6" stroke-linecap="round"/><path d="M30 82c40 14 120 14 160 0" fill="none" stroke="#ffd9b0" stroke-width="4" stroke-dasharray="3 11" stroke-linecap="round"/></symbol>
+<symbol id="lassi" viewBox="0 0 120 220"><path d="M12 32h96l-13 174q-1 10-12 10H37q-11 0-12-10z" fill="#dcebf0"/><path d="M18 46h84l-12 156q-1 7-8 7H38q-7 0-8-7z" fill="url(#gm)"/><path d="M10 42c-4-22 22-20 28-28 10-12 34-12 44 0 8 8 32 6 28 28-10 12-90 12-100 0z" fill="#fffdf6"/><path d="M12 44c16 9 80 9 96 0" fill="none" stroke="#dcd6ca" stroke-width="4"/><g fill="#6f9a2d"><path d="M44 24l10-4 2 7zM66 18l9 5-8 4zM82 30l9-1-4 7zM56 36l8-3 1 7zM32 34l7-2v7z"/></g><path d="M32 66l8 124" stroke="#fff" stroke-width="7" stroke-linecap="round"/></symbol>
+<symbol id="ghee" viewBox="0 0 140 180"><path d="M22 44h96c14 8 16 18 16 32v84q0 14-14 14H20q-14 0-14-14V76c0-14 2-24 16-32z" fill="#dcebf0"/><path d="M24 62h92c10 6 11 12 11 20v74q0 11-11 11H24q-11 0-11-11V82c0-8 1-14 11-20z" fill="url(#gg)"/><rect x="18" y="8" width="104" height="38" rx="7" fill="#fff6d2"/><path d="M18 34h104" stroke="#c98212" stroke-width="4"/><path d="M28 84v62" stroke="#fff3c4" stroke-width="8" stroke-linecap="round"/></symbol>
+<symbol id="makhan" viewBox="0 0 220 130"><ellipse cx="110" cy="96" rx="104" ry="26" fill="#8d98a3"/><ellipse cx="110" cy="90" rx="104" ry="26" fill="#eef2f5"/><ellipse cx="110" cy="90" rx="80" ry="17" fill="#c5ced6"/><path d="M42 88c-6-34 22-34 32-52 12-22 46-26 58-4 10 18 46 18 46 54-22 20-114 20-136 2z" fill="#fff6d2"/><path d="M178 86c0-36-36-36-46-54 0 30-12 58-40 70 36 3 72-3 86-16z" fill="#ecd99a"/><path d="M66 70c8-18 20-14 28-32" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/></symbol>
+</defs></svg><!--/SYM-->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="malai" viewBox="0 0 220 140"><path d="M14 50h192c-6 46-36 80-60 84H74C50 130 20 96 14 50z" fill="url(#gs)"/><ellipse cx="110" cy="48" rx="98" ry="28" fill="#eef2f5"/><ellipse cx="110" cy="48" rx="84" ry="21" fill="#fff3d0"/><path d="M46 46c14-26 40 2 58-16s44-6 40 10 22 0 28 8c-20 18-104 22-126-2z" fill="#fffdf6"/><path d="M70 44c14-8 24 4 40-6" fill="none" stroke="#e8d9ad" stroke-width="5" stroke-linecap="round"/></symbol>
+<symbol id="khoya" viewBox="0 0 220 140"><ellipse cx="110" cy="112" rx="104" ry="24" fill="#c5ced6"/><ellipse cx="110" cy="106" rx="104" ry="24" fill="#eef2f5"/><path d="M36 58l78-26 70 20v44l-72 22-76-20z" fill="#e3bf86"/><path d="M36 58l78-26 70 20-72 24z" fill="#f3dcb0"/><path d="M112 76l72-24v44l-72 22z" fill="#c99b5c"/><path d="M52 74l20 6M58 90l30 8M130 86l30-10M126 102l20-6" stroke="#b5884a" stroke-width="4" stroke-linecap="round"/></symbol>
+<symbol id="paneer" viewBox="0 0 220 140"><ellipse cx="110" cy="112" rx="104" ry="24" fill="#a84f2b"/><ellipse cx="110" cy="106" rx="104" ry="24" fill="#d98452"/><g id="cu"><path d="M30 66l36-14 34 12v36l-34 14-36-12z" fill="#fffdf6"/><path d="M66 78l34-14v36l-34 14z" fill="#e2dccb"/></g><use href="#cu" x="86" y="2"/><use href="#cu" x="44" y="-38"/></symbol>
+<symbol id="kheer" viewBox="0 0 180 160"><path d="M14 44h152l-20 90q-4 18-22 18H56q-18 0-22-18z" fill="url(#gc)"/><ellipse cx="90" cy="44" rx="78" ry="26" fill="#d98452"/><ellipse cx="90" cy="45" rx="66" ry="19" fill="#fff6dc"/><g fill="#6f9a2d"><path d="M60 40l14-4 2 7zM96 34l12 6-10 4zM82 52l13-3-5 8z"/></g><g fill="#c9863d"><ellipse cx="116" cy="50" rx="9" ry="4"/><ellipse cx="80" cy="36" rx="8" ry="4"/></g></symbol>
+</defs></svg>
+<style>
+header{background:#c8141c;color:#fff;position:relative;overflow:hidden}
+nav{display:flex;gap:0 24px;flex-wrap:wrap;padding:0 max(5vw,16px);background:#8f0d14}nav a{color:#fff;text-decoration:none;font-weight:700;font-size:16px;line-height:44px}nav a:hover{text-decoration:underline}
+.hero{text-align:center;padding:clamp(28px,4vw,52px) 16px 0}
+h1{font-size:clamp(46px,10vw,124px);line-height:.98;margin:0 0 14px}
+.hero p{font-size:clamp(18px,2.2vw,23px);margin:0 auto 20px}
+.row{display:flex;justify-content:center;align-items:flex-end;gap:clamp(8px,2.4vw,34px);margin:30px auto 0;max-width:1160px;height:clamp(170px,25vw,290px)}
+.row svg{flex:none}
+.k1{aspect-ratio:160/230;height:100%}.k2{aspect-ratio:110/230;height:92%}.k3{aspect-ratio:220/140;height:52%}.k4{aspect-ratio:120/220;height:76%}.k5{aspect-ratio:140/180;height:62%}.k6{aspect-ratio:220/130;height:48%}
+.wave{display:block;width:200%;height:44px;margin-top:-22px;position:relative;animation:w 14s linear infinite}@keyframes w{to{transform:translateX(-50%)}}
+@media(max-width:700px){.k5,.k6{display:none}.row{height:165px;gap:10px}.k3{height:42%}}
+</style>
+<header><nav><a href="#order">Order</a><a href="#card">Visiting card</a><a href="#pay">Payment</a><a href="#place">Location</a></nav>
+<div class="hero"><h1>Gousia Milk Shop</h1><p>Milk, yogurt, lassi, ghee, butter, khoya and more</p><a class="btn" href="#order">Order on WhatsApp</a>
+<div class="row" aria-hidden="true"><svg class="k3"><use href="#dahi"/></svg><svg class="k2"><use href="#milk"/></svg><svg class="k1"><use href="#can"/></svg><svg class="k4"><use href="#lassi"/></svg><svg class="k5"><use href="#ghee"/></svg><svg class="k6"><use href="#makhan"/></svg></div></div>
+<svg class="wave" viewBox="0 0 2400 44" preserveAspectRatio="none" aria-hidden="true"><path fill="var(--bg)" d="M0 22q150-30 300 0t300 0 300 0 300 0 300 0 300 0 300 0 300 0V44H0z"/></svg></header>
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.it{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;border-bottom:1px solid var(--line);padding:12px 0}
+#items b{display:block;font-size:20px;line-height:1.25}#items small{font-size:15px}
+.st{display:flex;align-items:center}.st button{width:44px;height:44px;border:0;border-radius:50%;background:#c8141c;color:#fff;font:700 24px/1 Figtree,sans-serif;cursor:pointer}.st button:disabled{opacity:.3;cursor:default}.st output{width:40px;text-align:center;font-weight:800;font-size:20px;font-variant-numeric:tabular-nums}
+form{background:var(--soft);padding:24px;border-radius:12px}label{display:block;font-weight:700;font-size:15px;margin-bottom:4px}
+input,textarea{width:100%;font:16px/1.5 Figtree,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);margin-bottom:14px}
+#sum{margin:0 0 16px;font-weight:700}form .btn{width:100%;background:#1f7a3a;color:#fff}form .btn:hover{background:#186330}form small{display:block;font-size:14px;margin-top:10px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+
+#pics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding-block:clamp(28px,4vw,48px) 0}#pics figure{margin:0}#pics img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}#pics figcaption{font-weight:700;margin-top:8px}
+#items h3{font-size:25px;margin:26px 0 2px}#items h3:first-child{margin-top:0}
+.pic{width:84px;height:84px;border-radius:50%;object-fit:cover;display:block}span.pic{background:var(--soft);display:grid;place-items:center}.pic svg{width:58px;height:58px}
+@media(min-width:761px){#f{position:sticky;top:20px}}@media(max-width:700px){#pics{grid-template-columns:repeat(2,minmax(0,1fr))}.pic{width:68px;height:68px}.pic svg{width:46px;height:46px}}
+</style>
+<main><div class="band" id="pics" aria-label="Photos"><figure><img src="img/cow.jpg" alt="A black and white cow grazing on green grass"><figcaption>Dairy cow</figcaption></figure><figure><img src="img/milk.jpg" alt="A jug, bottle and glass of white milk"><figcaption>Fresh milk</figcaption></figure><figure><img src="img/butter.jpg" alt="A block of butter in its wrapper"><figcaption>Butter</figcaption></figure><figure><img src="img/eggs.jpg" alt="Brown eggs in a tray"><figcaption>Eggs</figcaption></figure></div><section class="band" id="order"><div class="in"><h2>Build your order</h2><div class="two"><div id="items"></div>
+<form id="f"><p id="sum" aria-live="polite"></p><label for="nm">Your name</label><input id="nm" autocomplete="name"><label for="ad">Delivery address</label><textarea id="ad" rows="2" autocomplete="street-address"></textarea>
+<a class="btn" id="send" href="https://wa.me/923276978353" target="_blank" rel="noopener">Send on WhatsApp</a><small>WhatsApp opens with your order written out. Press send there. The shop will confirm the price.</small></form></div></div></section>
+<!--CSS--><style>
+.face{container-type:inline-size;position:absolute;inset:0;overflow:hidden;text-align:left}
+.face p{margin:0;position:absolute;line-height:1.2;white-space:nowrap;max-width:none}.face svg{position:absolute}
+.f1{background:#c8141c;color:#fff}.f1::after{content:"";position:absolute;inset:auto 0 0;height:12%;background:#ffd21f}
+.f1 .n{left:6cqw;top:6.5cqw;font:400 12.4cqw/.98 'Lilita One',sans-serif}.f1 .s{left:6.3cqw;top:33cqw;font-size:3.7cqw}
+.f1 .o{left:6.3cqw;top:40.5cqw;font-size:5.2cqw;font-weight:800;color:#ffd21f}
+.f1 .c{right:5cqw;bottom:4cqw;width:22cqw;height:32cqw;z-index:1}.f1 .b{right:26cqw;bottom:4cqw;width:11cqw;height:23cqw;z-index:1}
+.f2{background:#fff;color:#2a0608}.f2 .q{right:6cqw;top:7.5cqw;width:32cqw;height:32cqw}
+.f2 .l{right:6cqw;width:32cqw;text-align:center;top:42.5cqw;font-size:3.5cqw;font-weight:700}
+.f2 .w{left:6cqw;top:7cqw;font-size:3.6cqw}.f2 .t{left:6cqw;top:12cqw;font-size:7.4cqw;font-weight:800;color:#c8141c}
+.f2 .p{left:6cqw;top:27cqw;font-size:4.4cqw;font-weight:800}.f2 .e{left:6cqw;top:33.5cqw;font-size:3.6cqw;line-height:1.45}
+.f2::after{content:"";position:absolute;inset:auto 0 0;height:5%;background:#c8141c}
+</style><!--/CSS-->
+<style>
+#card{background:var(--soft)}#card .two{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:center}
+.flip{display:block;width:100%;max-width:560px;aspect-ratio:90/54;perspective:1400px;cursor:pointer;margin:auto;border-radius:12px}
+.flip:focus-visible{outline:3px solid var(--ink);outline-offset:6px}
+.turn{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.3,.8,.3,1);animation:peek 2.4s 1s ease-in-out}
+@keyframes peek{40%,60%{transform:rotateY(180deg)}}.on .turn{transform:rotateY(180deg)}
+.turn .face{border-radius:12px;backface-visibility:hidden;-webkit-backface-visibility:hidden}.turn .f2{transform:rotateY(180deg)}
+@media(max-width:760px){#card .two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="card"><div class="in two"><div><h2>Digital visiting card</h2><p>Tap the card to turn it over. Scan the code on the back to open WhatsApp.</p></div>
+<div class="flip" id="flip" role="button" tabindex="0" aria-label="Turn the card over"><div class="turn"><!--F1--><div class="face f1"><p class="n">Gousia<br>Milk Shop</p><p class="s">Milk, yogurt, lassi, ghee</p><p class="o">M Jamshaid</p><svg class="c"><use href="#can"/></svg><svg class="b"><use href="#milk"/></svg></div><!--/F1--><!--F2--><div class="face f2"><svg class="q" viewBox="0 0 25 25" aria-label="WhatsApp QR code"><path class="qrline" stroke="#8f0d14" d="M0 0.5h7m1 0h1m2 0h3m2 0h1m1 0h7m-25 1h1m5 0h1m1 0h2m4 0h1m1 0h1m1 0h1m5 0h1m-25 1h1m1 0h3m1 0h1m1 0h1m1 0h4m2 0h1m1 0h1m1 0h3m1 0h1m-25 1h1m1 0h3m1 0h1m6 0h2m3 0h1m1 0h3m1 0h1m-25 1h1m1 0h3m1 0h1m1 0h1m2 0h2m5 0h1m1 0h3m1 0h1m-25 1h1m5 0h1m4 0h4m1 0h1m1 0h1m5 0h1m-25 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-16 1h2m1 0h2m1 0h1m-16 1h1m2 0h10m2 0h1m1 0h1m2 0h1m1 0h3m-24 1h2m1 0h1m2 0h4m1 0h1m2 0h2m2 0h5m-24 1h4m1 0h3m3 0h1m1 0h1m1 0h5m1 0h1m2 0h1m-25 1h1m1 0h2m3 0h2m1 0h1m1 0h1m3 0h1m1 0h2m1 0h4m-25 1h1m3 0h1m1 0h4m1 0h2m1 0h1m2 0h2m5 0h1m-25 1h2m3 0h1m1 0h3m2 0h1m2 0h1m4 0h1m2 0h1m-24 1h3m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m2 0h5m-25 1h1m2 0h1m1 0h1m1 0h2m2 0h2m2 0h1m3 0h1m1 0h2m1 0h1m-25 1h1m1 0h8m1 0h1m1 0h2m1 0h5m1 0h2m-16 1h1m3 0h1m1 0h1m1 0h1m3 0h1m1 0h2m-24 1h7m1 0h4m4 0h1m1 0h1m1 0h1m3 0h1m-25 1h1m5 0h1m1 0h1m4 0h1m2 0h1m3 0h1m-21 1h1m1 0h3m1 0h1m1 0h1m6 0h6m-21 1h1m1 0h3m1 0h1m1 0h2m1 0h3m1 0h4m4 0h2m-25 1h1m1 0h3m1 0h1m3 0h2m2 0h1m2 0h1m2 0h5m-25 1h1m5 0h1m2 0h1m2 0h1m6 0h2m1 0h3m-25 1h7m1 0h4m2 0h1m1 0h1m1 0h1m2 0h1m2 0h1"/></svg><p class="l">Scan to order</p><p class="w">Phone and WhatsApp</p><p class="t">0327 6978353</p><p class="p">Easypaisa and JazzCash</p><p class="e">Account name: M Jamshaid<br>Same number</p></div><!--/F2--></div></div></div></section>
+<style>
+#pay .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,5vw,72px)}#pay .g div{border-top:4px solid var(--red);padding:16px 0 24px}
+#pay h3{margin:0 0 4px;font-size:27px}#pay span{font-weight:800;font-size:clamp(28px,4.4vw,46px);line-height:1.25;color:var(--red);white-space:nowrap}
+#place{background:#8f0d14;color:#fff}#place .two{align-items:center}#place .two>svg{width:100%;height:210px}
+footer{background:#2a0608;color:#fff;padding:26px max(5vw,16px) 32px;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}footer a{color:#ffd21f;font-weight:800;font-size:21px;text-decoration:none}
+@media(max-width:600px){#pay .g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="pay"><div class="in"><h2>Payment</h2><div class="g"><div><h3>Easypaisa</h3><p>Account name: M Jamshaid</p><span>0327 6978353</span></div><div><h3>JazzCash</h3><p>Account name: M Jamshaid</p><span>0327 6978353</span></div></div><button class="btn" id="copy">Copy number</button></div></section>
+<section class="band" id="place"><div class="in two"><div><h2>Find the shop</h2><p>Ask on WhatsApp and the shop will send you its location.</p><a class="btn" style="margin-top:20px" target="_blank" rel="noopener" href="https://wa.me/923276978353?text=Assalam-o-Alaikum%2C%20please%20send%20me%20the%20shop%20location.">Ask for the location</a></div><svg aria-hidden="true"><use href="#can"/></svg></div></section></main>
+<footer><span>Gousia Milk Shop, M Jamshaid. Photos show typical products.</span><a href="tel:+923276978353">0327 6978353</a></footer>
+<script>{
+const $=i=>document.getElementById(i),I=[
+['cowmilk','Cow milk','litre','*milk','Milk'],['buffalomilk','Buffalo milk','litre','milk'],['hotmilk','Hot milk','glass','*hotmilk'],
+['dahi','Yogurt (dahi)','kg','dahi','Yogurt and lassi'],['sweetlassi','Sweet lassi','glass','lassi'],['saltlassi','Salted lassi','glass','lassi'],
+['ghee','Desi ghee','kg','ghee','Ghee, butter and cream'],['makhan','Butter (makhan)','pao','*butter'],['malai','Cream (malai)','pao','malai'],['paneer','Paneer','pao','paneer'],
+['khoya','Khoya','kg','khoya','Sweets and more'],['kheer','Kheer','cup','kheer'],['icecream','Ice cream','cone','*icecream'],['eggs','Eggs','dozen','*eggs']];
+let q=I.map(()=>0);
+$('items').innerHTML=I.map(([,n,u,p,g],i)=>`${g?`<h3>${g}</h3>`:''}<div class="it">${p[0]==='*'?`<img class="pic" src="img/${p.slice(1)}.jpg" alt="">`:`<span class="pic"><svg aria-hidden="true"><use href="#${p}"/></svg></span>`}<div><b>${n}</b><small>per ${u}</small></div><div class="st"><button type="button" data-i="${i}" data-d="-1" aria-label="Less ${n}">−</button><output id="q${i}">0</output><button type="button" data-i="${i}" data-d="1" aria-label="More ${n}">+</button></div></div>`).join('');
+const draw=()=>{const L=I.map((x,i)=>q[i]?`${x[1]}: ${q[i]} ${x[2]}`:'').filter(Boolean);
+I.forEach((_,i)=>{$('q'+i).textContent=q[i];document.querySelector(`[data-i="${i}"][data-d="-1"]`).disabled=!q[i]});
+$('sum').textContent=L.length?L.join(', '):'Press + beside an item to add it.';
+const n=$('nm').value.trim(),a=$('ad').value.trim();
+$('send').href='https://wa.me/923276978353?text='+encodeURIComponent(['Assalam-o-Alaikum, Gousia Milk Shop!',L.length?'My order:':'I want to place an order.',...L,n&&'Name: '+n,a&&'Address: '+a].filter(Boolean).join('\n'))};
+$('items').onclick=e=>{const b=e.target.closest('button');if(b){q[b.dataset.i]=Math.max(0,q[b.dataset.i]+ +b.dataset.d);draw()}};
+$('f').oninput=draw;$('f').onsubmit=e=>e.preventDefault();
+const fl=$('flip'),go=()=>fl.classList.toggle('on');fl.onclick=go;fl.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}};
+$('copy').onclick=async()=>{const b=$('copy');try{await navigator.clipboard.writeText('03276978353');b.textContent='Number copied'}catch{b.textContent='Copy blocked, use the number above'}setTimeout(()=>b.textContent='Copy number',2500)};
+const h=window.claude?.hot,start=d=>{if(d?.k){q=I.map(x=>d.k[x[0]]||0);$('nm').value=d.n||'';$('ad').value=d.a||''}draw()};
+h?.snapshot?.(()=>({k:Object.fromEntries(I.map((x,i)=>[x[0],q[i]])),n:$('nm').value,a:$('ad').value}));h?.ready?h.ready(start):start(h?.data);draw();
+}</script></body></html>
